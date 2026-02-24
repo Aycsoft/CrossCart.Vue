@@ -1,0 +1,96 @@
+
+// 供应商报价产品
+export interface PurchaseSupplierProductsInfo {
+      // 
+      Id?: string
+      // 供应商id
+      SupplierId?: string
+      // 产品id
+      ProductId?: string
+      // 默认供应商
+      IsDefaultSupplier?: string
+      // 供应商品号
+      SupplierShopNo?: number
+      // 供应商产品地址
+      SupplierProductUrl?: number
+      // 仓库Sku
+      WarehouseSku?: string
+      // 含税单价
+      TaxInclusivePrice?: number
+      // 不含税单价
+      TaxExclusivePrice?: number
+      // 税率
+      TaxRate?: number
+      // 采购参考价
+      ReferencePurchasePrice?: number
+      // 币种
+      CurrencyType?: number
+      // 是否有有效期
+      HaveExpiry?: string
+      // 有效期至
+      ExpiryDate?: string
+      // 交付天数
+      LeadTimeDays?: number
+      // 最低采购量
+      MinOrderQuantity?: number
+      // 采购单位
+      PurchaseUnit?: number
+      // 默认采购员
+      DefaultBuyer?: string
+      // 仓库Sku标准系数
+      仓库sku标准系数?: number
+      // 1688产品标准系数
+      PlatformSkuRatio?: number
+      // 创建时间
+      CreateTime?: string
+      // 修改时间
+      UpdateTime?: string
+}
+ 
+// 供应商报价产品参数
+export interface PurchaseSupplierProductsRequestParam extends PageRequestParam {
+      // 
+      Id?: string
+      // 供应商id
+      SupplierId?: string
+      // 产品id
+      ProductId?: string
+      // 默认供应商
+      IsDefaultSupplier?: string
+      // 供应商品号
+      SupplierShopNo?: number
+      // 供应商产品地址
+      SupplierProductUrl?: number
+      // 仓库Sku
+      WarehouseSku?: string
+      // 含税单价
+      TaxInclusivePrice?: number
+      // 不含税单价
+      TaxExclusivePrice?: number
+      // 税率
+      TaxRate?: number
+      // 采购参考价
+      ReferencePurchasePrice?: number
+      // 币种
+      CurrencyType?: number
+      // 是否有有效期
+      HaveExpiry?: string
+      // 有效期至
+      ExpiryDate?: string
+      // 交付天数
+      LeadTimeDays?: number
+      // 最低采购量
+      MinOrderQuantity?: number
+      // 采购单位
+      PurchaseUnit?: number
+      // 默认采购员
+      DefaultBuyer?: string
+      // 仓库Sku标准系数
+      仓库sku标准系数?: number
+      // 1688产品标准系数
+      PlatformSkuRatio?: number
+      // 创建时间
+      CreateTime?: string
+      // 修改时间
+      UpdateTime?: string
+}

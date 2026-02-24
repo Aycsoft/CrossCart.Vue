@@ -1,0 +1,31 @@
+/**
+ *
+ * @Author Yang
+ */
+import type { App } from 'vue'
+import FloatingVue from 'floating-vue'
+import type { Plugin } from '#/global'
+import 'floating-vue/dist/style.css'
+
+const pluginConfig: Plugin.PluginConfig = {
+  install(app: App) {
+    app.use(FloatingVue, { distance: 12 })
+    const components = import.meta.glob('./components/**/*.vue')
+    Object.keys(components).forEach(async (key) => {
+      const component: any = await components[key]()
+      app.component(component.default.name, component.default)
+    })
+  },
+  config: {
+    enable: true,
+    info: {
+      name: 'mine-admin/basic-ui',
+      version: '1.0.0',
+      author: 'X.Mo',
+      description: ' 跨境电商管理平台基础UI',
+      order: 99999,
+    },
+  },
+}
+
+export default pluginConfig

@@ -1,0 +1,72 @@
+
+// 供应商联系人
+export interface PurchaseSupplierContactsInfo {
+      // 主键ID
+      Id?: string
+      // 供应商ID
+      SupplierId?: string
+      // 联系人
+      ContactPerson?: string
+      // 联系电话
+      PhoneNumber?: string
+      // FAX
+      Fax?: string
+      // 中文联系地址
+      ChineseAddress?: string
+      // 英文联系地址
+      EnglishAddress?: string
+      // 退货地址
+      ReturnAddress?: string
+      // 联系邮箱
+      Email?: string
+      // QQ
+      Qq?: string
+      // 微信
+      Wechat?: string
+      // 旺旺
+      Wangwang?: string
+      // Skype
+      Skype?: string
+      // 是否默认联系方式
+      IsDefault?: string
+      // 创建时间
+      CreateTime?: string
+      // 更新时间
+      UpdateTime?: string
+}
+ 
+// 供应商联系人参数
+export interface PurchaseSupplierContactsRequestParam extends PageRequestParam {
+      // 主键ID
+      Id?: string
+      // 供应商ID
+      SupplierId?: string
+      // 联系人
+      ContactPerson?: string
+      // 联系电话
+      PhoneNumber?: string
+      // FAX
+      Fax?: string
+      // 中文联系地址
+      ChineseAddress?: string
+      // 英文联系地址
+      EnglishAddress?: string
+      // 退货地址
+      ReturnAddress?: string
+      // 联系邮箱
+      Email?: string
+      // QQ
+      Qq?: string
+      // 微信
+      Wechat?: string
+      // 旺旺
+      Wangwang?: string
+      // Skype
+      Skype?: string
+      // 是否默认联系方式
+      IsDefault?: string
+      // 创建时间
+      CreateTime?: string
+      // 更新时间
+      UpdateTime?: string
+}
